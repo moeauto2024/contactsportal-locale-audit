@@ -1,0 +1,7 @@
+{
+  "required_languages": ["en", "es"],
+  "pages": [
+    {"url": "https://example.org/en/", "file": "pages/en.html"},
+    {"url": "https://example.org/es/", "file": "pages/es.html"}
+  ]
+}
